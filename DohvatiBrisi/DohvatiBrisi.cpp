@@ -43,7 +43,8 @@ int main() {
 
 	// Pražnjenje direktne datoteke
 	z.mbr = 0;
-	for (i = 0; i <= 999; i++) fwrite(&z, sizeof(z), 1, direktna);
+	for (i = 0; i <= 999; i++)
+		fwrite(&z, sizeof(z), 1, direktna);
 
 	// Prijepis iz slijedne formatirane u direktnu neformatiranu
 	while (fscanf(slijedna, "%3d%s%s", &z.mbr, z.ime, z.spol) != EOF) {

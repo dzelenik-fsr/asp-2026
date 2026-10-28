@@ -20,20 +20,21 @@ int Kontrola(char JMBG[]) {
 char* datum(char* JMBG) {
 	int d, m, g; // lokalne varijable – vrijede samo unutar funkcije
 	char* p; // pokazivaè je deklariran, ali nije inicijaliziran!
+	char c;
 	// Citanje iz niza
 	// JMBG ima oblik DDMMYYYXXXXXX
-	sscanf(JMBG, "%2d%2d%3d", &d, &m, &g);
+	sscanf(JMBG, "%2d%2d%1c%2d", &d, &m, &c, &g);
 	// Ispis u niz treba biti oblika DD.MM.GGGG.
 	p = (char*)malloc(11 * sizeof(char));
 	//* pokazivaè je inicijaliziran i naredbom malloc zauzeta je memorija potrebna za pohranu datuma u formatu DD.MM.GGGG */
 	  // 21. stoljece?
-	if (g < 100) {
+	/*if (g < 100) {
 		g += 2000;
 	}
 	else {
 		g += 1000;
-	}
-	sprintf(p, "%02d.%02d.%04d", d, m, g);
+	}*/
+	sprintf(p, "%02d.%02d.%02d", d, m, g);
 	// datum je zapisan na adresu na koju pokazuje pokazivaè p
 	return p;
 }

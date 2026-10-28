@@ -43,7 +43,7 @@ int main(void) {
 	// binarno trazenje
 	while (1) {
 		printf("Upisite trazenu vrijednost, -1 za kraj >");
-		scanf("%d", &x);
+		(void)scanf("%d", &x);
 		if (x == -1) return 0;
 		i = BinTraz(a, x, n, &brojpokusaja);
 		if (i < 0) {
