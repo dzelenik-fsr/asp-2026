@@ -2,6 +2,7 @@
 #include <stdio.h>
 #include <conio.h>
 #include <stdlib.h>
+
 long fakt(int n) {
 	long nfakt;
 	if (n <= 1) {	// 0! = 1! = 1

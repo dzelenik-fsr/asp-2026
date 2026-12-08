@@ -26,7 +26,7 @@ float kamrac3(float g, int n, float p) {
 	if (n <= 0)
 		return g;
 	else
-		return ( p / 100 * g) + kamrac(g, n - 1, p);
+		return ( p / 100 * g) + kamrac3(g, n - 1, p);
 }
 
 

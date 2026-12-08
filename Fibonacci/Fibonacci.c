@@ -28,20 +28,21 @@ int FibonacciIzravno(int n) {
 /***	Fibonacci rekurzivno					***/
 /***	F(0) = F(1) = 1							**/
 /***	F(i) = F(i - 2) + F(i - 1); i>1			**/
-int Fibonacci(int n, int *brojac) {
-  int fib;
-  if (n <= 1) {
-    fib = 1; 
-  } else {
-    fib = Fibonacci(n-2, brojac) + Fibonacci(n-1, brojac);
-	  if (fib < 0) {
-		  printf ("\nNe moze se prikazati %d. Fibonaccijev broj!", n);
-		  (void)_getch();
-		  exit (1);
-	  }
-  }
-  (*brojac) ++; 
-  return fib;
+int Fibonacci(int n, int* brojac) {
+	int fib;
+	if (n <= 1) {
+		fib = 1;
+	}
+	else {
+		fib = Fibonacci(n - 2, brojac) + Fibonacci(n - 1, brojac);
+		if (fib < 0) {
+			printf("\nNe moze se prikazati %d. Fibonaccijev broj!", n);
+			(void)_getch();
+			exit(1);
+		}
+	}
+	(*brojac)++;
+	return fib;
 }
 
 int main() {
