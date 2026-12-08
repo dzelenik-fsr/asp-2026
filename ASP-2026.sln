@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
-VisualStudioVersion = 18.11.12328.437 stable
+VisualStudioVersion = 18.11.12328.437
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DatumJMBG", "DatumJMBG\DatumJMBG.vcxproj", "{598C9D94-8B3B-4D13-A587-87FBBA999D16}"
 EndProject
@@ -52,6 +52,12 @@ EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Kamate", "Kamate\Kamate.vcxproj", "{9A5949A6-2FEE-4FFE-8EFA-56D7D3BA89F2}"
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Lista", "Lista\Lista.vcxproj", "{776CECEF-EE79-4786-BD64-29E11EFAC198}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Red", "Red\Red.vcxproj", "{EB22B445-DD2C-4A54-A82F-5726D4A69D08}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "RedListom", "RedListom\RedListom.vcxproj", "{168DF5E7-2B08-4CD8-AC14-82D1238219BF}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Stablo", "Stablo\Stablo.vcxproj", "{EC56597B-BDC6-4661-B4BF-93DA2B40EB28}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -261,6 +267,30 @@ Global
 		{776CECEF-EE79-4786-BD64-29E11EFAC198}.Release|x64.Build.0 = Release|x64
 		{776CECEF-EE79-4786-BD64-29E11EFAC198}.Release|x86.ActiveCfg = Release|Win32
 		{776CECEF-EE79-4786-BD64-29E11EFAC198}.Release|x86.Build.0 = Release|Win32
+		{EB22B445-DD2C-4A54-A82F-5726D4A69D08}.Debug|x64.ActiveCfg = Debug|x64
+		{EB22B445-DD2C-4A54-A82F-5726D4A69D08}.Debug|x64.Build.0 = Debug|x64
+		{EB22B445-DD2C-4A54-A82F-5726D4A69D08}.Debug|x86.ActiveCfg = Debug|Win32
+		{EB22B445-DD2C-4A54-A82F-5726D4A69D08}.Debug|x86.Build.0 = Debug|Win32
+		{EB22B445-DD2C-4A54-A82F-5726D4A69D08}.Release|x64.ActiveCfg = Release|x64
+		{EB22B445-DD2C-4A54-A82F-5726D4A69D08}.Release|x64.Build.0 = Release|x64
+		{EB22B445-DD2C-4A54-A82F-5726D4A69D08}.Release|x86.ActiveCfg = Release|Win32
+		{EB22B445-DD2C-4A54-A82F-5726D4A69D08}.Release|x86.Build.0 = Release|Win32
+		{168DF5E7-2B08-4CD8-AC14-82D1238219BF}.Debug|x64.ActiveCfg = Debug|x64
+		{168DF5E7-2B08-4CD8-AC14-82D1238219BF}.Debug|x64.Build.0 = Debug|x64
+		{168DF5E7-2B08-4CD8-AC14-82D1238219BF}.Debug|x86.ActiveCfg = Debug|Win32
+		{168DF5E7-2B08-4CD8-AC14-82D1238219BF}.Debug|x86.Build.0 = Debug|Win32
+		{168DF5E7-2B08-4CD8-AC14-82D1238219BF}.Release|x64.ActiveCfg = Release|x64
+		{168DF5E7-2B08-4CD8-AC14-82D1238219BF}.Release|x64.Build.0 = Release|x64
+		{168DF5E7-2B08-4CD8-AC14-82D1238219BF}.Release|x86.ActiveCfg = Release|Win32
+		{168DF5E7-2B08-4CD8-AC14-82D1238219BF}.Release|x86.Build.0 = Release|Win32
+		{EC56597B-BDC6-4661-B4BF-93DA2B40EB28}.Debug|x64.ActiveCfg = Debug|x64
+		{EC56597B-BDC6-4661-B4BF-93DA2B40EB28}.Debug|x64.Build.0 = Debug|x64
+		{EC56597B-BDC6-4661-B4BF-93DA2B40EB28}.Debug|x86.ActiveCfg = Debug|Win32
+		{EC56597B-BDC6-4661-B4BF-93DA2B40EB28}.Debug|x86.Build.0 = Debug|Win32
+		{EC56597B-BDC6-4661-B4BF-93DA2B40EB28}.Release|x64.ActiveCfg = Release|x64
+		{EC56597B-BDC6-4661-B4BF-93DA2B40EB28}.Release|x64.Build.0 = Release|x64
+		{EC56597B-BDC6-4661-B4BF-93DA2B40EB28}.Release|x86.ActiveCfg = Release|Win32
+		{EC56597B-BDC6-4661-B4BF-93DA2B40EB28}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
